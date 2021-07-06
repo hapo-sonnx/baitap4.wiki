@@ -1,4 +1,4 @@
-# Word cơ bản với git
+# Workflow cơ bản với git
 * clone git có sẵn
 
 ![image](https://user-images.githubusercontent.com/86998900/124613849-dc2b7780-de9d-11eb-8985-19467318b41d.png)
