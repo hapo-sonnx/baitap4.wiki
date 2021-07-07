@@ -61,11 +61,11 @@
 
 * kiểm tra
 
-![image](https://user-images.githubusercontent.com/86998900/124616916-b05dc100-dea0-11eb-84aa-b388404921b3.png)
+![image](https://user-images.githubusercontent.com/86998900/124687385-fcd7e980-defe-11eb-805c-e7ba52aeb250.png)
 
 * add và commit
 
-![image](https://user-images.githubusercontent.com/86998900/124617009-c9667200-dea0-11eb-9822-52efe1449540.png)
+![image](https://user-images.githubusercontent.com/86998900/124687440-16793100-deff-11eb-9e5f-e612061d302c.png)
 
 * push
 
@@ -73,7 +73,7 @@
 
 * tạo PR
 
-![image](https://user-images.githubusercontent.com/86998900/124617499-2cf09f80-dea1-11eb-864b-9d8a0c5ee8aa.png)
+![image](https://user-images.githubusercontent.com/86998900/124687486-2f81e200-deff-11eb-99ad-97dfbb39cd59.png)
 
 
 
