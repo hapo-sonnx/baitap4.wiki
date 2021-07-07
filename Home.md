@@ -15,11 +15,11 @@
 
 ![image](https://user-images.githubusercontent.com/86998900/124614507-7f7c8c80-de9e-11eb-9379-f2c1614c1257.png)
 
-* thực hiện config
+* thực hiện pull và xuất hiện config
 
 ![image](https://user-images.githubusercontent.com/86998900/124614622-a0dd7880-de9e-11eb-892a-2e958af79a03.png)
 
-* fix conflic
+* fix config và commit lại
 
 ![image](https://user-images.githubusercontent.com/86998900/124614765-ca969f80-de9e-11eb-92d9-1229b0d2e276.png)
 
